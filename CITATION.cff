@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si usa este material, cítelo así."
+type: dataset
+title: "Baruqués: un patrón de respuesta conocida para comprobar si un sistema de IA entrega lo que recibe"
+authors:
+  - family-names: "Sánchez Gómez"
+    given-names: "Mario Alberto"
+    orcid: "https://orcid.org/0009-0007-9656-6648"
+version: "1.2"
+date-released: "2026-12-14"
+url: "https://github.com/DrMario-max/Baruques"
