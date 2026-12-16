@@ -4,7 +4,7 @@ Un patrón de respuesta conocida para comprobar si un sistema de IA entrega exac
 
 **Creador:** Dr. Mario Alberto Sánchez Gómez, MPM. Curridabat, Costa Rica. ORCID [0009-0007-9656-6648](https://orcid.org/0009-0007-9656-6648).
 
-Los programas, las pruebas y los informes de este repositorio los elaboró Claude (Fable 5.2, de Anthropic) a pedido del creador y bajo su dirección.
+Los programas, las pruebas y los informes de este repositorio los elaboró Claude (Fable 5.2 y Opus 5.5, de Anthropic) a pedido del creador y bajo su dirección.
 
 ## Qué es
 
@@ -33,6 +33,10 @@ M = numpy.round(M, 3)      # la fila i es la palabra i
 - Lo que no es palabra ni sello es DESCONOCIDO.
 
 Identificador del instrumento v1: BRQ-295E-0E92-ED1E-BC7D.
+
+## Versión vigente del protocolo de prueba: 1.3
+
+Desde el 16 de diciembre de 2026. La aprobó el creador; todavía no la ha revisado nadie ajeno al trabajo. Qué cambió, con qué pruebas y qué falta: `Nota de version 1.3.md`.
 
 ## Resultados del 14 de diciembre de 2026
 
@@ -65,8 +69,10 @@ Cada resultado vale para ese sistema, en esa configuración y ese día.
 | `Informe 2 Ronda en otros sistemas.md` | Copilot, Gemini, Google en Modo IA y Perplexity con el protocolo v1 |
 | `Informe 3 Límites matemáticos del Baruqués v1.md` | Separación entre palabras, ruido, vectores desconocidos y capacidad |
 | `Informe 4 Primera ronda con el protocolo v1.2.md` | Copilot y Gemini con huella, palabras plantadas y líneas de frontera |
-| `Procedimiento de prueba v1.2.md` | Cómo se administra y se puntúa una ronda |
-| `Baruques protocolo de prueba v1.2.zip` | Generador, calificador, lector de referencia, firma y autoprueba |
+| `Nota de version 1.3.md` | Qué cambia en la 1.3, pruebas que la respaldan, huellas y lo que falta |
+| `Baruques protocolo de prueba v1.3.zip` | Versión vigente: generador, calificador, lector de referencia, firma y autoprueba |
+| `Procedimiento de prueba v1.2.md` | Cómo se administra y se puntúa una ronda. Sigue igual en la 1.3; los cambios de calificación están en la nota de versión |
+| `Baruques protocolo de prueba v1.2.zip` | Versión anterior, sin cambios. Con ella se obtuvo el informe 4 |
 | `Limites matematicos del Baruques v1 programas.zip` | Programas y resultados del informe 3 |
 | `Diccionario basico Baruques v1.txt` | Las 2 000 palabras del diccionario básico |
 | `Baruques Sellado/` | Informe 5: variante opcional con cifrado (Baruqués Sellado), mapa privado y ataques. No reemplaza al v1 ni al protocolo v1.2 |
@@ -75,7 +81,7 @@ Los paquetes completos de las tres rondas (mensajes enviados, respuestas copiada
 
 ## Cómo comprobarlo
 
-Dentro de `Baruques protocolo de prueba v1.2.zip`:
+Dentro de `Baruques protocolo de prueba v1.3.zip`:
 
 ```
 python3 autoprueba.py      comprueba el generador y el calificador sin usar ninguna IA
