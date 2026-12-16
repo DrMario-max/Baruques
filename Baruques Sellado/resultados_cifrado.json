@@ -1,0 +1,43 @@
+{
+ "ida_y_vuelta_300": true,
+ "mismo_mensaje_distinto_cifrado": true,
+ "ejemplo_cifrado_como_palabras": [
+  "alain almagro pontevedresa pido organizada letras maldonado mark operadoras aseguradoras monserrat organizando fúnebres menacho maniobra inagotable intervenido a cartuja stop hexagonal dimensiones beni casadas",
+  "bandera rescatado hiniesta microorganismo iniciado consejeros marciales introduzca gallega corazon escasas cortando electores heladas irreparable chammani avanzamos aaron sufragó recibe planeó revolucionarias suma balear"
+ ],
+ "clave_incorrecta_rechazada": true,
+ "alteracion_detectada": true,
+ "tolera_redondeo_4_decimales": true,
+ "ataque_estadistico": {
+  "100": [
+   [
+    0.0014566642388929353,
+    0.0
+   ],
+   [
+    0.0003745318352059925,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "1000": [
+   [
+    0.00025949953660797036,
+    0.00014342058085335246
+   ],
+   [
+    0.00021642679363705227,
+    0.0002828854314002829
+   ],
+   [
+    7.24427702115329e-05,
+    7.052683546089287e-05
+   ]
+  ]
+ },
+ "texto_conocido_50_revelado": 0.0005400192864030858,
+ "azar_palabra_mas_comun": 0.0741297178453646
+}

@@ -1,0 +1,389 @@
+[
+ {
+  "n": 1,
+  "seed": 0,
+  "palabras": 28,
+  "distintas": 23,
+  "tok": 0.10714285714285714,
+  "tipos": 0.043478260869565216,
+  "contenido": 0.0,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "hoy a un por las que se ha y en el gobierno de los millones de su parte del por lo que no es el presidente de la"
+   ]
+  ]
+ },
+ {
+  "n": 1,
+  "seed": 1,
+  "palabras": 39,
+  "distintas": 31,
+  "tok": 0.07692307692307693,
+  "tipos": 0.03225806451612903,
+  "contenido": 0.0,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "may efe con lo que es una de el por ciento del año pasado en un en su el a las que ha sido el gobierno y para todos los millones de la de los dos años y se"
+   ]
+  ]
+ },
+ {
+  "n": 1,
+  "seed": 2,
+  "palabras": 27,
+  "distintas": 25,
+  "tok": 0.14814814814814814,
+  "tipos": 0.08,
+  "contenido": 0.0,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "hoy en un por lo más de la que no se ha con una su parte de los millones de a las el presidente del gobierno y"
+   ]
+  ]
+ },
+ {
+  "n": 10,
+  "seed": 0,
+  "palabras": 315,
+  "distintas": 198,
+  "tok": 0.33015873015873015,
+  "tipos": 0.06060606060606061,
+  "contenido": 0.006060606060606061,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "a las dos el presidente del partido aunque así como la posibilidad de cuatro años de otros tres en el portavoz del pp y la necesidad de forma"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el una nueva situación que la mañana mismo día en su director general de barcelona o por otro de junio un total de prensa tras la ue durante varios meses al acuerdo sobre"
+   ]
+  ]
+ },
+ {
+  "n": 10,
+  "seed": 1,
+  "palabras": 308,
+  "distintas": 196,
+  "tok": 0.288961038961039,
+  "tipos": 0.05612244897959184,
+  "contenido": 0.0,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "mayor parte el presidente del gobierno es de que nos va a hacer política y desde y lo que le había del mundo señaló que son las relaciones entre la ciudad de estado de la final sobre las elecciones"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el portavoz del han sido así lo que la primera vez siempre con que el de prensa tras el contra él y no tiene un centro añadió que debe a quien ya"
+   ]
+  ]
+ },
+ {
+  "n": 10,
+  "seed": 2,
+  "palabras": 283,
+  "distintas": 176,
+  "tok": 0.2862190812720848,
+  "tipos": 0.045454545454545456,
+  "contenido": 0.0,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "así al equipo el primer ministro de junio para este año pasado cuando era un grupo de ser a de pesetas por ciento más la comisión nacional"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "mientras que es un total de prensa en el gobierno"
+   ]
+  ]
+ },
+ {
+  "n": 50,
+  "seed": 0,
+  "palabras": 1411,
+  "distintas": 744,
+  "tok": 0.42593905031892276,
+  "tipos": 0.05913978494623656,
+  "contenido": 0.017543859649122806,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "por su juicio el presidente del cinco minutos ambos casi la comunidad de san antonio de aquella mañana en el jefe del gobierno y la historia de cultura"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el otro tanto mejor que la conferencia ayer miércoles en al final estaba de ministerio fiscal las autoridades de ayudas a través de todo le la colaboración entre ellos fuera una mayor número"
+   ]
+  ]
+ },
+ {
+  "n": 50,
+  "seed": 1,
+  "palabras": 1296,
+  "distintas": 674,
+  "tok": 0.4035493827160494,
+  "tipos": 0.050445103857566766,
+  "contenido": 0.02262443438914027,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "países hoy el diputado del partido ya de que puede estar su equipo español y francia y efe que ambos grupos del mundo señaló que prevé para ver como la situación de formación de la otra vez para evitar"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el presidente del real madrid may efe que la muerte sólo cuenta con que el de san antonio el proceso electoral y se espera un hombre tenía que lleva su ex general"
+   ]
+  ]
+ },
+ {
+  "n": 50,
+  "seed": 2,
+  "palabras": 1338,
+  "distintas": 674,
+  "tok": 0.44245142002989535,
+  "tipos": 0.057863501483679525,
+  "contenido": 0.016417910447761194,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "metros sobre todo el último libro de defensa del psoe pp cuando le tenía un total de unos millones de pesetas al año para la comisión nacional"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "había que hay un plan de seguridad en el número"
+   ]
+  ]
+ },
+ {
+  "n": 100,
+  "seed": 0,
+  "palabras": 2746,
+  "distintas": 1292,
+  "tok": 0.4395484340859432,
+  "tipos": 0.04643962848297214,
+  "contenido": 0.030006978367062107,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "por su juicio el presidente del tribunal laboral subida aún la voluntad de ninguna lista de carácter público en el informe del congreso y la creación de trabajadores"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el trabajo importantes cambios que la frontera común domingo en al menos dinero de mercado europeo las negociaciones de dar a pesar de junio cuando la próxima está quienes mediante una nueva economía"
+   ]
+  ]
+ },
+ {
+  "n": 100,
+  "seed": 1,
+  "palabras": 2670,
+  "distintas": 1235,
+  "tok": 0.41310861423220974,
+  "tipos": 0.03967611336032389,
+  "contenido": 0.015441176470588236,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "quien afirmó el pleno del gobierno ya de que pueden establecer una conferencia internacional y mucho y dijo que estos efectos del real hay que sólo con igual o la venta de seis de la mejor tiempo con motivo"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el portavoz del consejero manifestó otro dijo que la cultura era víctima para que el de esa experiencia el proyecto conjunto y se supone un alguna explicó que tenía una mujer ministro"
+   ]
+  ]
+ },
+ {
+  "n": 100,
+  "seed": 2,
+  "palabras": 2771,
+  "distintas": 1278,
+  "tok": 0.42764345001804405,
+  "tipos": 0.03286384976525822,
+  "contenido": 0.011946591707659873,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "interior sobre asuntos el tribunal superior de capital del comercio e italia pero consideró un papel de esta millones de dólares al mismo para la comisión antes"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "hay que tiene un programa de junio en el ministro"
+   ]
+  ]
+ },
+ {
+  "n": 250,
+  "seed": 0,
+  "palabras": 6694,
+  "distintas": 2517,
+  "tok": 0.45981475948610695,
+  "tipos": 0.04211362733412793,
+  "contenido": 0.047194244604316545,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "por una pequeña el presidente del organismo físico zaragoza promover la falta de nuestra literatura de teatro estatal en el presupuesto del sur y la totalidad de esos"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el gobierno portugués aseguró que la compuestos conductores presentan en al menos millones de córdoba perdió las posibilidades de dirección a partir de junio o la muerte fue llevado dar un informe oficialmente"
+   ]
+  ]
+ },
+ {
+  "n": 250,
+  "seed": 1,
+  "palabras": 6776,
+  "distintas": 2582,
+  "tok": 0.3670306965761511,
+  "tipos": 0.027498063516653758,
+  "contenido": 0.03125,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "ayer recordó el nombramiento por gobierno español de que cualquier cosa una especie tecnología y temporada y dijo que ambos preguntado por eso ya que ver con derecho o la entrega de club de la comunidad internacional con armas"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el presidente por cooperación antiterrorista era dijo que la jornada ante previstas para que el de ellos posee el segundo vehículo y no habrá un mínimo aunque que serán una pena equipo"
+   ]
+  ]
+ },
+ {
+  "n": 250,
+  "seed": 2,
+  "palabras": 6964,
+  "distintas": 2617,
+  "tok": 0.3732050545663412,
+  "tipos": 0.02292701566679404,
+  "contenido": 0.017817371937639197,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "tipo según destacó el director rueda de vida del diversos técnicos presentes también cárcel por listas de cinco millones de dólares al año para la empresa nacional"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "demás que consideró por intentos de confianza en el número"
+   ]
+  ]
+ },
+ {
+  "n": 500,
+  "seed": 0,
+  "palabras": 13418,
+  "distintas": 4084,
+  "tok": 0.4836786406319869,
+  "tipos": 0.034524975514201764,
+  "contenido": 0.05666089965397924,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "por su mirada el presidente del penalti lanzado cámara ésta la red de asuntos espíritu de heridas leves en el contenido del ejército y la conclusión de minas"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el gobierno concede apuntó que la sabía tan poner en al respecto millones de vino grande las sesiones de promoción a través de junio cuando la reunión tiene previsto ofrecer una política exterior"
+   ]
+  ]
+ },
+ {
+  "n": 500,
+  "seed": 1,
+  "palabras": 13868,
+  "distintas": 4289,
+  "tok": 0.4260888376117681,
+  "tipos": 0.031942177663791094,
+  "contenido": 0.06962113798406264,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "gonzález añadió el silencio del gobierno español de que economía norteamericana una entrevista intelectuales y gran y dijo que esa versión del campo hay que mantuvo con cifras como la caja de origen de la zona económica con chile"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el presidente del teatro marruecos interior dijo que la firma fue vital para que el de eeuu comenzará el máximo permitido y no suponen un don juan que sufre una prestación general"
+   ]
+  ]
+ },
+ {
+  "n": 500,
+  "seed": 2,
+  "palabras": 13949,
+  "distintas": 4240,
+  "tok": 0.38662269696752455,
+  "tipos": 0.031132075471698113,
+  "contenido": 0.06560580681183696,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "sino según afirmó el director regional de vida los trabajos cocina doce si hijo al registro de unos millones de pesetas del año con la federación central"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "catalán que destacó al reino de bombas en el ambiente"
+   ]
+  ]
+ },
+ {
+  "n": 1000,
+  "seed": 0,
+  "palabras": 26975,
+  "distintas": 6361,
+  "tok": 0.5022798887859129,
+  "tipos": 0.031598805219305144,
+  "contenido": 0.08648261025457153,
+  "ejemplos": [
+   [
+    "por su lado el presidente del bid enrique iglesias reafirmó la voluntad de esa institución de continuar cooperando en el impulso del desarrollo y la reconstrucción de nicaragua",
+    "por su editorial el presidente del inem litro administraciones matrimonio la cumbre de nuestra escala de desempleo bajó en el desierto del estudio y la absolución de hacienda"
+   ],
+   [
+    "el gobierno norteamericano considera que la opep debería aumentar en al menos millones de barriles diarios las cuotas de producción a partir de junio cuando la organización tiene previsto celebrar una reunión ministerial",
+    "el gobierno sirio considera que la deuda pueda cumplir en al menos millones de santo cerrar las bajas de venta a través de junio cuando la decisión sólo deben presentar una reunión ministerial"
+   ]
+  ]
+ },
+ {
+  "n": 1000,
+  "seed": 1,
+  "palabras": 27723,
+  "distintas": 6466,
+  "tok": 0.5149875554593659,
+  "tipos": 0.03356016084132385,
+  "contenido": 0.10297029702970296,
+  "ejemplos": [
+   [
+    "rato subrayó el convencimiento del gobierno español de que europa necesita una moneda estable y fuerte y dijo que esa depreciación del euro tiene que ver con cuestiones como la diferencia de crecimiento de la unión europea con eeuu",
+    "cómo añadió el fichaje del gobierno español de que tarde comenta una presunta estafa y posible y dijo que esa península del principado tiene que ver con dificultades más la ocupación de tratamiento de la ue debe con carácter"
+   ],
+   [
+    "el presidente del cne etanislao gonzález dijo que la campaña fue articulada para que el de mayo falle el sistema automatizado y se registre un caos electoral que provoque una desestabilización general",
+    "el presidente del pnv hecha pública dijo que la asociación está prevista para que el de mayo plantearse el título vigilancia y se dirigió un leve socialista que presidió una acusada después"
+   ]
+  ]
+ },
+ {
+  "n": 1000,
+  "seed": 2,
+  "palabras": 27608,
+  "distintas": 6549,
+  "tok": 0.5144885540423065,
+  "tipos": 0.03298213467704993,
+  "contenido": 0.09380069116298752,
+  "ejemplos": [
+   [
+    "además según explicó el secretario regional de organización del sindicato policial esto también supondría un ahorro de unos millones de pesetas al año para la administración central",
+    "además según explicó el número garcía de vida del desempleo protección nosotros también forman un prototipo de unos millones de pesetas al año para la operación sector"
+   ],
+   [
+    "parece que hay un poco de inestabilidad en el ambiente",
+    "necesita que hay un buen de representación en el español"
+   ]
+  ]
+ }
+]

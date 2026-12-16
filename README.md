@@ -69,6 +69,7 @@ Cada resultado vale para ese sistema, en esa configuración y ese día.
 | `Baruques protocolo de prueba v1.2.zip` | Generador, calificador, lector de referencia, firma y autoprueba |
 | `Limites matematicos del Baruques v1 programas.zip` | Programas y resultados del informe 3 |
 | `Diccionario basico Baruques v1.txt` | Las 2 000 palabras del diccionario básico |
+| `Baruques Sellado/` | Informe 5: variante opcional con cifrado (Baruqués Sellado), mapa privado y ataques. No reemplaza al v1 ni al protocolo v1.2 |
 
 Los paquetes completos de las tres rondas (mensajes enviados, respuestas copiadas y registros) todavía no están publicados aquí. Los informes los describen.
 
