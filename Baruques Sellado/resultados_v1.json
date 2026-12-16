@@ -1,0 +1,26 @@
+{
+ "palabras": 2000,
+ "filas_cabecera": 24,
+ "ejemplo_descifrado": "hola claude saludos desde costa rica",
+ "ejemplo_cifrado_leido_como_palabras": "iii condición malo fernando hubiese capital delante cine quedar mierda momentos hermana necesitamos pequeñas nuestra hacerse agosto oro actual aprender primera cocina federal café tratar bienes google llegado acerca alcalde",
+ "ruido_0.0": {
+  "correctos": 2000,
+  "rechazados_por_sello": 0,
+  "descifrados_mal": 0
+ },
+ "ruido_0.06": {
+  "correctos": 2000,
+  "rechazados_por_sello": 0,
+  "descifrados_mal": 0
+ },
+ "ruido_0.1": {
+  "correctos": 1999,
+  "rechazados_por_sello": 1,
+  "descifrados_mal": 0
+ },
+ "ruido_0.13": {
+  "correctos": 1754,
+  "rechazados_por_sello": 246,
+  "descifrados_mal": 0
+ }
+}

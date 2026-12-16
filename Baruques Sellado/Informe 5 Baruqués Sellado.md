@@ -65,6 +65,25 @@ El atacante recibe además el mapa; solo le falta la clave.
 
 Como referencia, adivinar siempre la palabra más común acertaría el 7,4 % de las palabras.
 
+## Experimento 3: Sellado con el mapa real v1 y el ruido del protocolo
+
+- Mapa: diccionario básico v1 (2 000 palabras), matriz regenerada con la semilla 2026, normalizada y redondeada a 3 decimales, como indica el README.
+- Con este mapa cada mensaje lleva 24 filas de cabecera.
+- Mensajes: 2 000 por nivel de ruido, de 5 a 25 palabras del diccionario elegidas al azar.
+- Ruido: gaussiano sumado a cada número y redondeo a 3 decimales, como en el informe 3.
+- El ejemplo «hola claude saludos desde costa rica» se cifró y se descifró exacto.
+
+Se hicieron dos corridas con la misma selección de mensajes y el mismo ruido, pero con claves distintas (la clave se genera al azar en cada corrida):
+
+| Ruido | Correctos (corrida 1 / 2) | Rechazados por el sello (1 / 2) | Descifrados mal (1 / 2) |
+|---|---|---|---|
+| 0 | 2 000 / 2 000 | 0 / 0 | 0 / 0 |
+| 0,06 (ruido de las pruebas) | 2 000 / 2 000 | 0 / 0 | 0 / 0 |
+| 0,10 | 1 996 / 1 999 | 4 / 1 | 0 / 0 |
+| 0,13 | 1 786 / 1 754 | 214 / 246 | 0 / 0 |
+
+En ninguna corrida se entregó un mensaje descifrado mal. Cuando el ruido es alto, el sello rechaza el mensaje completo. Es el mismo principio del v1, que falla hacia DESCONOCIDO y no hacia otra palabra, con una diferencia: en el Sellado basta un error en cualquier fila, cabecera incluida, para perder el mensaje entero. El lector del Sellado usa la fila más cercana, sin el umbral de 0,85 del v1, así que estas cifras no se comparan directamente con las del informe 3.
+
 ## Límites
 
 - El atacante es un algoritmo clásico, no un modelo de IA. En el experimento 1, los porcentajes son un piso: un atacante más fuerte debería recuperar más.
@@ -82,9 +101,10 @@ Como referencia, adivinar siempre la palabra más común acertaría el 7,4 % de 
 | `prueba_cifrado.py` | Pruebas del experimento 2 |
 | `experimento.py` | Experimento 1 (mapa privado sin cifrado) |
 | `cribs.py` | Ataque con texto conocido del experimento 1 |
+| `prueba_v1.py` | Experimento 3 (mapa real v1 con ruido); resultados de la corrida 2 en `resultados_v1.json` |
 | `anneal.c` | Recocido simulado usado por ambos ataques |
 | `resultados.json`, `cribs.json`, `resultados_cifrado.json` | Resultados obtenidos |
 
-Para reproducir: Python 3 con numpy, nltk (corpus `conll2002` y `cess_esp`) y cryptography; compilar con `gcc -O3 -o anneal anneal.c -lm`; luego `python3 experimento.py 1,10,50,100,250,500,1000 3 10000000 resultados.json`, `python3 cribs.py` y `python3 prueba_cifrado.py`. Las claves se generan al azar en cada corrida, así que los cifrados de ejemplo cambian; los porcentajes deberían quedar en rangos similares.
+Para reproducir: Python 3 con numpy, nltk (corpus `conll2002` y `cess_esp`) y cryptography; compilar con `gcc -O3 -o anneal anneal.c -lm`; luego `python3 experimento.py 1,10,50,100,250,500,1000 3 10000000 resultados.json`, `python3 cribs.py`, `python3 prueba_cifrado.py` y `python3 prueba_v1.py . "../Diccionario basico Baruques v1.txt"`. Las claves se generan al azar en cada corrida, así que los cifrados de ejemplo cambian; los porcentajes deberían quedar en rangos similares.
 
 Todos los derechos reservados. Ver `LICENCIA.md` en la raíz del repositorio.
