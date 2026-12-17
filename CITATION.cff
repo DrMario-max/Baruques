@@ -6,6 +6,9 @@ authors:
   - family-names: "Sánchez Gómez"
     given-names: "Mario Alberto"
     orcid: "https://orcid.org/0009-0007-9656-6648"
-version: "1.3"
-date-released: "2026-12-16"
+version: "1.4"
+date-released: "2026-12-17"
 url: "https://github.com/DrMario-max/Baruques"
+license:
+  - CC-BY-NC-4.0
+  - PolyForm-Noncommercial-1.0.0

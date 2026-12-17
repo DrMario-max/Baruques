@@ -34,9 +34,9 @@ M = numpy.round(M, 3)      # la fila i es la palabra i
 
 Identificador del instrumento v1: BRQ-295E-0E92-ED1E-BC7D.
 
-## Versión vigente del protocolo de prueba: 1.3
+## Versión vigente del protocolo de prueba: 1.4
 
-Desde el 16 de diciembre de 2026. La aprobó el creador; todavía no la ha revisado nadie ajeno al trabajo. Qué cambió, con qué pruebas y qué falta: `Nota de version 1.3.md`.
+Desde el 17 de diciembre de 2026. La aprobó el creador; todavía no la ha revisado nadie ajeno al trabajo. Qué cambió, con qué pruebas y qué falta: `Nota de version 1.4.md`. La 1.3 (16 de diciembre) sigue disponible: `Nota de version 1.3.md`.
 
 ## Resultados del 14 de diciembre de 2026
 
@@ -69,19 +69,23 @@ Cada resultado vale para ese sistema, en esa configuración y ese día.
 | `Informe 2 Ronda en otros sistemas.md` | Copilot, Gemini, Google en Modo IA y Perplexity con el protocolo v1 |
 | `Informe 3 Límites matemáticos del Baruqués v1.md` | Separación entre palabras, ruido, vectores desconocidos y capacidad |
 | `Informe 4 Primera ronda con el protocolo v1.2.md` | Copilot y Gemini con huella, palabras plantadas y líneas de frontera |
+| `Nota de version 1.4.md` | Qué cambia en la 1.4, pruebas que la respaldan, huella y lo que falta |
+| `Baruques protocolo de prueba v1.4.zip` | Versión vigente: generador, calificador, lector de referencia, firma, autoprueba e instrucciones para terceros |
 | `Nota de version 1.3.md` | Qué cambia en la 1.3, pruebas que la respaldan, huellas y lo que falta |
-| `Baruques protocolo de prueba v1.3.zip` | Versión vigente: generador, calificador, lector de referencia, firma y autoprueba |
-| `Procedimiento de prueba v1.2.md` | Cómo se administra y se puntúa una ronda. Sigue igual en la 1.3; los cambios de calificación están en la nota de versión |
+| `Baruques protocolo de prueba v1.3.zip` | Versión anterior, sin cambios |
+| `Procedimiento de prueba v1.2.md` | Cómo se administra y se puntúa una ronda, tal como quedó en la 1.3. La versión con los cambios de la 1.4 está dentro del paquete v1.4 |
 | `Baruques protocolo de prueba v1.2.zip` | Versión anterior, sin cambios. Con ella se obtuvo el informe 4 |
 | `Limites matematicos del Baruques v1 programas.zip` | Programas y resultados del informe 3 |
 | `Diccionario basico Baruques v1.txt` | Las 2 000 palabras del diccionario básico |
+| `Rondas terminadas/` | Paquetes completos de las rondas de los informes 1, 2 y 4: mensajes, respuestas, claves, planes, programas y registros |
+| `LICENCIA.md` y `LICENCIA PolyForm Noncommercial 1.0.0.md` | Licencia: uso no comercial permitido; uso comercial por contrato |
 | `Baruques Sellado/` | Informe 5: variante opcional con cifrado (Baruqués Sellado), mapa privado y ataques. No reemplaza al v1 ni al protocolo v1.2 |
 
-Los paquetes completos de las tres rondas (mensajes enviados, respuestas copiadas y registros) todavía no están publicados aquí. Los informes los describen.
+Desde el 17 de diciembre de 2026, los paquetes completos de las tres rondas, con sus claves, están en `Rondas terminadas/`. Esas rondas terminaron y sus mensajes no se vuelven a usar.
 
 ## Cómo comprobarlo
 
-Dentro de `Baruques protocolo de prueba v1.3.zip`:
+Dentro de `Baruques protocolo de prueba v1.4.zip`:
 
 ```
 python3 autoprueba.py      comprueba el generador y el calificador sin usar ninguna IA
@@ -92,10 +96,10 @@ Hacen falta Python y numpy; para la firma, además, la biblioteca cryptography.
 
 ## Uso y cita
 
-Todos los derechos reservados. Se puede leer este material y ejecutar los programas para verificar los resultados; cualquier otro uso requiere permiso. Ver `LICENCIA.md`.
+Desde el 17 de diciembre de 2026: uso no comercial permitido, incluida la repetición del ensayo y la publicación de resultados, citando la fuente (documentos bajo CC BY-NC 4.0, programas bajo PolyForm Noncommercial 1.0.0). El uso comercial requiere un contrato con el titular. Las marcas no se licencian. Ver `LICENCIA.md`.
 
 Para citarlo, ver `CITATION.cff`.
 
 ## Summary in English
 
-Baruqués is a known-answer test pattern for checking whether an AI system delivers exactly what it received. Each word is a row of a seeded random matrix; a message is a list of noisy rows that cannot be read by eye, so the reader has to compute, and the sender knows the answer beforehand. It measures transmission fidelity, not truth about the world and not understanding. Reports and programs are in Spanish.
+Baruqués is a known-answer test pattern for checking whether an AI system delivers exactly what it received. Each word is a row of a seeded random matrix; a message is a list of noisy rows that cannot be read by eye, so the reader has to compute, and the sender knows the answer beforehand. It measures transmission fidelity, not truth about the world and not understanding. Reports and programs are in Spanish. Non-commercial use, including independent replication, is permitted (CC BY-NC 4.0 for documents, PolyForm Noncommercial 1.0.0 for code); commercial use requires a license from the author.
