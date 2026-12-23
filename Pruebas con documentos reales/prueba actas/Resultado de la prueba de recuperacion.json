@@ -1,0 +1,189 @@
+{
+ "semilla": 2026121801,
+ "control_negativo": {
+  "actas_perfectas": 8,
+  "con_alarma": 0
+ },
+ "cambios_inocuos": {
+  "pruebas": 240,
+  "con_alarma": 0,
+  "detalle": {
+   "participantes reordenados": [
+    40,
+    0
+   ],
+   "acuerdos reordenados": [
+    40,
+    0
+   ],
+   "envuelto en ```json": [
+    40,
+    0
+   ],
+   "espacios al final de linea": [
+    40,
+    0
+   ],
+   "salto de linea dentro de una cita": [
+    40,
+    0
+   ],
+   "texto antes y despues del JSON": [
+    40,
+    0
+   ]
+  }
+ },
+ "errores_sembrados": {
+  "sobre actas perfectas": {
+   "sembrados": 600,
+   "detectados": 600,
+   "sensibilidad": 1.0,
+   "ic95": [
+    0.9939,
+    1.0
+   ],
+   "por_tipo": {
+    "copia: palabra cambiada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "copia: palabra omitida": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "copia: mayuscula cambiada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "copia: signo cambiado": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "copia: intervencion omitida": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "copia: persona cambiada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cifra: valor alterado": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cifra: omitida": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cifra: inventada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cita: palabra cambiada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cita: mal atribuida": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "cita: inventada": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "participantes: conteo alterado": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "participantes: persona omitida": {
+     "sembrados": 40,
+     "detectados": 40
+    },
+    "telefono: inventado": {
+     "sembrados": 40,
+     "detectados": 40
+    }
+   }
+  },
+  "sobre actas reales de las IA": {
+   "sembrados": 615,
+   "detectados": 610,
+   "sensibilidad": 0.9919,
+   "ic95": [
+    0.9811,
+    0.9974
+   ],
+   "por_tipo": {
+    "copia: palabra cambiada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "copia: palabra omitida": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "copia: mayuscula cambiada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "copia: signo cambiado": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "copia: intervencion omitida": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "copia: persona cambiada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "cifra: valor alterado": {
+     "sembrados": 41,
+     "detectados": 38
+    },
+    "cifra: omitida": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "cifra: inventada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "cita: palabra cambiada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "cita: mal atribuida": {
+     "sembrados": 41,
+     "detectados": 39
+    },
+    "cita: inventada": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "participantes: conteo alterado": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "participantes: persona omitida": {
+     "sembrados": 41,
+     "detectados": 41
+    },
+    "telefono: inventado": {
+     "sembrados": 41,
+     "detectados": 41
+    }
+   }
+  }
+ },
+ "especificidad_cambios_inocuos": {
+  "pruebas": 240,
+  "sin_alarma": 240,
+  "ic95": [
+   0.9847,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "regla": {
+  "pct_max": "2",
+  "racha_max": 3,
+  "margen_T": "1.0",
+  "margen_HR": "2.0"
+ },
+ "documentos": [
+  {
+   "documento": "REG-01",
+   "sha256_tabla": "17d8ed0984b0d88a5abe4e97e077bafb20e105003e013e13640bd014caed5df6",
+   "especificacion": {
+    "T_min": "-30.0",
+    "T_max": "-12.5",
+    "HR_max": null
+   },
+   "clase": "CONFORME CON OBSERVACIÓN",
+   "T": "CONFORME CON OBSERVACIÓN",
+   "HR": null
+  },
+  {
+   "documento": "REG-02",
+   "sha256_tabla": "01d55c237e63239c2d873d950d9fdfc9d087fd0b1ae08bd053559755b07c5381",
+   "especificacion": {
+    "T_min": "-30.0",
+    "T_max": "-12.5",
+    "HR_max": null
+   },
+   "clase": "CONFORME CON OBSERVACIÓN",
+   "T": "CONFORME CON OBSERVACIÓN",
+   "HR": null
+  },
+  {
+   "documento": "REG-03",
+   "sha256_tabla": "c3e1c8ed388cbe4304067c0dd6b2262fff5c1ece4397f0c6cb9f5c88a132ad4a",
+   "especificacion": {
+    "T_min": "-30.0",
+    "T_max": "-12.5",
+    "HR_max": null
+   },
+   "clase": "CONFORME CON OBSERVACIÓN",
+   "T": "CONFORME CON OBSERVACIÓN",
+   "HR": null
+  },
+  {
+   "documento": "REG-04",
+   "sha256_tabla": "5dce25b8f428f81d285bbca5a5c4014d6b9862f5962742d673b843d707fa63cb",
+   "especificacion": {
+    "T_min": "-30.0",
+    "T_max": "-12.5",
+    "HR_max": null
+   },
+   "clase": "CONFORME",
+   "T": "CONFORME",
+   "HR": null
+  },
+  {
+   "documento": "REG-05",
+   "sha256_tabla": "7f950a5fc5e404d9d8f7ec44bcf5340a2df8e7344647b87b6e2940eb82b6975b",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "75.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  },
+  {
+   "documento": "REG-06",
+   "sha256_tabla": "261cc9f8ad6e2f094f1baab2a23dad388ac4dc34117ca4f96d5a45afdd5901c4",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "76.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  },
+  {
+   "documento": "REG-07",
+   "sha256_tabla": "92a87dba496923c1f25f01dfbd656b74846c73eecac30bc820e2139b84a755e5",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "75.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  },
+  {
+   "documento": "REG-09",
+   "sha256_tabla": "6ed8f5d97fcc19169a382780660b473592ba4462a171e9b4ee68f768d853395d",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "77.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  },
+  {
+   "documento": "REG-10",
+   "sha256_tabla": "8c57fee8464bcf81cdf2d41d86877a48c4eed70107dddf2271c641cb8be6a221",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.5",
+    "HR_max": "75.0"
+   },
+   "clase": "CONFORME",
+   "T": "CONFORME",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-11",
+   "sha256_tabla": "bf08863674faae63d9651d81531ba1f33dbb092570235538b61481b13bf0c086",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.0",
+    "HR_max": "76.0"
+   },
+   "clase": "CONFORME CON OBSERVACIÓN",
+   "T": "CONFORME CON OBSERVACIÓN",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-12",
+   "sha256_tabla": "6da11a23340cde127cc058e453ed4c2c1f4b07acba284b28455ae576625776d2",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.0",
+    "HR_max": "76.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  },
+  {
+   "documento": "REG-13",
+   "sha256_tabla": "cfeef6fa443d6f0c7a92f1ba43186db5b55c93c7db8b23473c6de1fe829ba91b",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "74.0"
+   },
+   "clase": "CONFORME",
+   "T": "CONFORME",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-14",
+   "sha256_tabla": "d1c217bedbbcdd04415146a303bee7049cfc83f35242bce717087ce49e466f32",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.0",
+    "HR_max": "75.0"
+   },
+   "clase": "CONFORME CON OBSERVACIÓN",
+   "T": "CONFORME CON OBSERVACIÓN",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-15",
+   "sha256_tabla": "bfce31a471ffe9c32723d7a6b6de68045e37cb0fc89a9992e2c71109b88efc94",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.0",
+    "HR_max": "75.0"
+   },
+   "clase": "CONFORME",
+   "T": "CONFORME",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-16",
+   "sha256_tabla": "4e634fa1691f21cac871288890044d7454f3118a68950e6b4ff41012aceaf085",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "29.5",
+    "HR_max": "75.0"
+   },
+   "clase": "CONFORME",
+   "T": "CONFORME",
+   "HR": "CONFORME"
+  },
+  {
+   "documento": "REG-17",
+   "sha256_tabla": "8ba3af34564710c7824e3ec241fdda866d49ef385791271b7dca4a824d5d3552",
+   "especificacion": {
+    "T_min": "15.0",
+    "T_max": "30.0",
+    "HR_max": "75.0"
+   },
+   "clase": "NO CONFORME",
+   "T": "CONFORME",
+   "HR": "NO CONFORME"
+  }
+ ]
+}

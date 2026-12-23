@@ -1,0 +1,2 @@
+c612552c84e9f2a9fb558e0ff0f07a8c52cfa81c12a34e5b0e4202bee8796374  calificador B/calificador_b.py
+Congelado el 16 de diciembre de 2026, antes del día 1. Escrito por un agente de Claude que solo recibió especificacion.md; la independencia se pidió por instrucción, no se impuso técnicamente.

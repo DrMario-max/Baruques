@@ -1,0 +1,61 @@
+name: Fase 2, un día de ensayo
+
+on:
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Día del ensayo (1, 2 o 3; 4 solo como repetición registrada)"
+        required: true
+      tope:
+        description: "Tope de gasto en dólares, a precio de lista (el programa nunca pasa de 25)"
+        required: true
+        default: "25"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fase2
+  cancel-in-progress: false
+
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Traer el repositorio
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo && git log -1 --format='commit %H del %cI'
+
+      - name: Preparar Python
+        run: |
+          python3 --version
+          if python3 -m venv venv; then PY="$PWD/venv/bin/python"; else PY=python3; fi
+          echo "PY=$PY" >> "$GITHUB_ENV"
+          "$PY" -m pip install --quiet "anthropic==2.21.0" "google-genai==3.9.0" "openai==3.72.0" \
+            || "$PY" -m pip install --quiet --user --break-system-packages "anthropic==2.21.0" "google-genai==3.9.0" "openai==3.72.0"
+          "$PY" -c "import anthropic, google.genai; print('anthropic', anthropic.__version__, '| google-genai', google.genai.__version__)"
+
+      - name: Autoprueba sin llamar a ninguna API
+        run: cd repo && "$PY" fase2.py ${{ inputs.dia }} --solo-generar
+
+      - name: Correr el piloto
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          BRQ_TOPE_USD: ${{ inputs.tope }}
+        run: cd repo && "$PY" fase2.py ${{ inputs.dia }}
+
+      - name: Guardar los resultados en el repositorio
+        if: always()
+        run: |
+          cd repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resultados || true
+          git commit -m "Resultados de la fase 2, día ${{ inputs.dia }}, corrida ${GITHUB_RUN_ID}" || echo "nada que guardar"
+          git push || echo "no se pudo subir"

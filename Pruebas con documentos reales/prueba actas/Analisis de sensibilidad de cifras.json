@@ -1,0 +1,270 @@
+{
+ "flash": {
+  "reales": 625,
+  "halladas": 612,
+  "omitidas": 13,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 13": {
+    "omitidas": {
+     "2": 2,
+     "8": 2
+    },
+    "de_mas": {}
+   },
+   "Clase 14": {
+    "omitidas": {
+     "3": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 15": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 16": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 17": {
+    "omitidas": {
+     "1": 1,
+     "3": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 18": {
+    "omitidas": {
+     "3": 2,
+     "1": 2
+    },
+    "de_mas": {}
+   },
+   "Clase 19": {
+    "omitidas": {
+     "20": 2
+    },
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {},
+    "de_mas": {}
+   }
+  }
+ },
+ "haiku": {
+  "reales": 77,
+  "halladas": 64,
+  "omitidas": 13,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 15": {
+    "omitidas": {
+     "2": 1,
+     "2:00": 1,
+     "5": 2,
+     "1045": 1,
+     "702": 1,
+     "8:30": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {
+     "2": 4,
+     "1": 1,
+     "2:00": 1
+    },
+    "de_mas": {}
+   }
+  }
+ },
+ "hidrogeno": {
+  "reales": 625,
+  "halladas": 615,
+  "omitidas": 10,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 13": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 14": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 15": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 16": {
+    "omitidas": {
+     "1010": 2,
+     "1013": 2,
+     "1012": 3,
+     "60": 1,
+     "3": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 17": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 18": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 19": {
+    "omitidas": {
+     "20": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {},
+    "de_mas": {}
+   }
+  }
+ },
+ "openai": {
+  "reales": 625,
+  "halladas": 624,
+  "omitidas": 1,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 13": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 14": {
+    "omitidas": {
+     "8": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 15": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 16": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 17": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 18": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 19": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {},
+    "de_mas": {}
+   }
+  }
+ },
+ "opus": {
+  "reales": 625,
+  "halladas": 620,
+  "omitidas": 5,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 13": {
+    "omitidas": {
+     "2": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 14": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 15": {
+    "omitidas": {
+     "8": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 16": {
+    "omitidas": {
+     "3": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 17": {
+    "omitidas": {
+     "1022": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 18": {
+    "omitidas": {
+     "2": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 19": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {},
+    "de_mas": {}
+   }
+  }
+ },
+ "sonnet": {
+  "reales": 562,
+  "halladas": 555,
+  "omitidas": 7,
+  "de_mas": 0,
+  "detalle": {
+   "Clase 13": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 14": {
+    "omitidas": {
+     "1": 1,
+     "18": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 15": {
+    "omitidas": {
+     "1": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 16": {
+    "omitidas": {},
+    "de_mas": {}
+   },
+   "Clase 17": {
+    "omitidas": {
+     "1": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 19": {
+    "omitidas": {
+     "20": 1
+    },
+    "de_mas": {}
+   },
+   "Clase 20": {
+    "omitidas": {
+     "2": 1,
+     "1": 1
+    },
+    "de_mas": {}
+   }
+  }
+ }
+}

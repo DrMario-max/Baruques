@@ -1,0 +1,42 @@
+name: Estudio puente 1 con seis modelos
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pasada:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Traer el repositorio
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+      - name: Preparar Python
+        run: |
+          python3 -m venv venv && echo "PY=$PWD/venv/bin/python" >> "$GITHUB_ENV"
+          venv/bin/python -m pip install --quiet "anthropic==2.21.0" "google-genai==3.9.0" "openai==3.72.0"
+      - name: Pasada con Gemini
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: cd "repo/estudio puente 1" && "$PY" pasada_estudio1.py
+      - name: Respaldo de las respuestas como artefacto
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: respuestas-estudio-puente-1
+          path: repo/estudio puente 1/respuestas
+      - name: Guardar las respuestas
+        if: always()
+        run: |
+          cd repo
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "estudio puente 1" || true
+          git commit -m "Estudio puente 1: respuestas, corrida ${GITHUB_RUN_ID}" || echo "nada que guardar"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done
