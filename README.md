@@ -78,7 +78,7 @@ Cada resultado vale para ese sistema, en esa configuración y ese día.
 | `Limites matematicos del Baruques v1 programas.zip` | Programas y resultados del informe 3 |
 | `Diccionario basico Baruques v1.txt` | Las 2 000 palabras del diccionario básico |
 | `Rondas terminadas/` | Paquetes completos de las rondas de los informes 1, 2 y 4: mensajes, respuestas, claves, planes, programas y registros |
-| `LICENCIA.md` y `LICENCIA PolyForm Noncommercial 1.0.0.md` | Licencia: uso no comercial permitido; uso comercial por contrato |
+| `LICENCIA.md` y `LICENCIA PolyForm Noncommercial 1.0.0.md` | Licencia: uso no comercial permitido; uso interno gratuito en empresas; servicios o productos para terceros, por contrato |
 | `Baruques Sellado/` | Informe 5: variante opcional con cifrado (Baruqués Sellado), mapa privado y ataques. No reemplaza al v1 ni al protocolo v1.2 |
 | `Fase 2/` | Cierre de la fase 2 (16 al 21 de diciembre de 2026): protocolo, aprobación, huellas, desviaciones, adenda, programas, calificadores A y B, prueba de estrés, informe de cierre y paquete de datos con respuestas, calificaciones y clave de controles |
 | `Pruebas con documentos reales/` | Prueba de actas, prueba completa con Gemini, estudio puente 1 y verificador de mapeos (17 al 21 de diciembre de 2026): protocolos, programas y resultados. Los documentos y las respuestas no se publican |
@@ -101,10 +101,10 @@ Hacen falta Python y numpy; para la firma, además, la biblioteca cryptography.
 
 ## Uso y cita
 
-Desde el 17 de diciembre de 2026: uso no comercial permitido, incluida la repetición del ensayo y la publicación de resultados, citando la fuente (documentos bajo CC BY-NC 4.0, programas bajo PolyForm Noncommercial 1.0.0). El uso comercial requiere un contrato con el titular. Las marcas no se licencian. Ver `LICENCIA.md`.
+Desde el 17 de diciembre de 2026: uso no comercial permitido, incluida la repetición del ensayo y la publicación de resultados, citando la fuente (documentos bajo CC BY-NC 4.0, programas bajo PolyForm Noncommercial 1.0.0). Desde el 23 de diciembre de 2026, las empresas pueden además usarlo sin costo para uso interno: evaluar o validar los sistemas de IA que desarrollan o usan. Ofrecer a terceros, a cambio de pago, servicios o productos hechos con el material requiere un contrato con el titular. Las marcas no se licencian. Ver `LICENCIA.md`.
 
 Para citarlo, ver `CITATION.cff`.
 
 ## Summary in English
 
-Baruqués is a known-answer test pattern for checking whether an AI system delivers exactly what it received. Each word is a row of a seeded random matrix; a message is a list of noisy rows that cannot be read by eye, so the reader has to compute, and the sender knows the answer beforehand. It measures transmission fidelity, not truth about the world and not understanding. Reports and programs are in Spanish. Non-commercial use, including independent replication, is permitted (CC BY-NC 4.0 for documents, PolyForm Noncommercial 1.0.0 for code); commercial use requires a license from the author.
+Baruqués is a known-answer test pattern for checking whether an AI system delivers exactly what it received. Each word is a row of a seeded random matrix; a message is a list of noisy rows that cannot be read by eye, so the reader has to compute, and the sender knows the answer beforehand. It measures transmission fidelity, not truth about the world and not understanding. Reports and programs are in Spanish. Non-commercial use, including independent replication, is permitted (CC BY-NC 4.0 for documents, PolyForm Noncommercial 1.0.0 for code); since 23 December 2026 companies may also use it internally at no cost; offering paid services or products built on it to third parties requires a written agreement with the author.
