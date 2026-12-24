@@ -1,6 +1,6 @@
 # Nota de versión 1.4 del protocolo de prueba del Baruqués
 
-17 de diciembre de 2026 · Dr. Mario Alberto Sánchez Gómez, MPM · 7195-2924 · mario@drsanchezcr.com
+17 de diciembre de 2026 · Dr. Mario Alberto Sánchez Gómez, MPM · ORCID 0009-0007-9656-6648
 Elaboración: Claude (Anthropic), a pedido y bajo la dirección del titular.
 
 **Estado:** aprobada por el titular el 17 de diciembre de 2026 a las 13:29, hora de Costa Rica. Falta la revisión independiente.
