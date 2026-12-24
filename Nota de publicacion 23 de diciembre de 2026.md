@@ -31,3 +31,13 @@ En `Fase 2/Informe de cierre de la fase 2.md`, la tabla de ejecución decía «m
 ## 4. La licencia cubre también el material anterior al 17 de diciembre
 
 La licencia decía que el material publicado antes del 17 de diciembre de 2026 conservaba «Todos los derechos reservados», salvo que el titular indicara otra cosa. El 23 de diciembre de 2026 el titular indicó que la licencia se aplica también a ese material. Son 21 archivos: el diccionario básico, los informes 1 a 4, las versiones 1.2 y 1.3 del protocolo de prueba, los programas del informe 3, la nota de versión 1.3, el procedimiento de prueba v1.2 y la carpeta `Baruques Sellado/`, con el informe 5. La indicación quedó escrita en `LICENCIA.md`; el resto del texto de la licencia no cambia.
+
+## 5. Depósito del repositorio en Zenodo
+
+El 23 de diciembre de 2026 el repositorio se depositó en Zenodo como conjunto de datos, versión 2026.12.23: https://doi.org/10.5281/zenodo.25585862. El DOI de todas las versiones es 10.5281/zenodo.25585861. El depósito es un archivo zip con los 95 archivos del repositorio tal como estaban después de la sección 4 de esta nota y antes de esta sección. Por eso no incluye esta sección ni la mención del DOI en `README.md` y `CITATION.cff`.
+
+| Archivo depositado | Tamaño | SHA-256 |
+|---|---|---|
+| `Baruqués repositorio versión 2026.12.23.zip` | 10 474 049 bytes | `676d19b43555c9287e7868e5078ac1182c7f9c5012187930d2716ead080c6810` |
+
+La nota técnica, versión 1, sigue en https://doi.org/10.5281/zenodo.25248738.
