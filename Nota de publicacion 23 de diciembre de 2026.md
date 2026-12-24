@@ -27,3 +27,7 @@ En `Fase 2/Informe de cierre de la fase 2.md`, la tabla de ejecución decía «m
 |---|---|
 | Antes, la que registra la nota del 22 de diciembre de 2026 | `54aa49eaad71dbc7a6a504524c6663466acd56644a5157daeaf9d464412331dd` |
 | Después de la fe de erratas | `919da6e3d148cd599d3367d6d7b572d7ae998bfdc99221e80f4c6b7beed88646` |
+
+## 4. La licencia cubre también el material anterior al 17 de diciembre
+
+La licencia decía que el material publicado antes del 17 de diciembre de 2026 conservaba «Todos los derechos reservados», salvo que el titular indicara otra cosa. El 23 de diciembre de 2026 el titular indicó que la licencia se aplica también a ese material. Son 21 archivos: el diccionario básico, los informes 1 a 4, las versiones 1.2 y 1.3 del protocolo de prueba, los programas del informe 3, la nota de versión 1.3, el procedimiento de prueba v1.2 y la carpeta `Baruques Sellado/`, con el informe 5. La indicación quedó escrita en `LICENCIA.md`; el resto del texto de la licencia no cambia.

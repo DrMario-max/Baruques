@@ -6,6 +6,8 @@ Esta versión la aprobó el titular el 23 de diciembre de 2026. Reemplaza a la v
 gratuito en empresas (sección 2). Se aplica al material publicado en este repositorio desde el 17 de diciembre de 2026. El material
 publicado antes conserva la licencia que tenía («Todos los derechos reservados»), salvo que el titular lo indique.
 
+Indicación del titular del 23 de diciembre de 2026: esta licencia se aplica también al material publicado en este repositorio antes del 17 de diciembre de 2026.
+
 ## 1. Uso no comercial: permitido
 
 - **Documentos** (protocolos, procedimientos, informes, notas, diccionario básico y datos de rondas terminadas):
