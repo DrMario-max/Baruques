@@ -41,3 +41,7 @@ El 23 de diciembre de 2026 el repositorio se depositó en Zenodo como conjunto d
 | `Baruqués repositorio versión 2026.12.23.zip` | 10 474 049 bytes | `676d19b43555c9287e7868e5078ac1182c7f9c5012187930d2716ead080c6810` |
 
 La nota técnica, versión 1, sigue en https://doi.org/10.5281/zenodo.25248738.
+
+## 6. La cita que pide la licencia usa el DOI del repositorio
+
+La condición de cita de `LICENCIA.md` indicaba el DOI de la nota técnica, 10.5281/zenodo.25248738. Desde el 23 de diciembre de 2026 indica el DOI del repositorio para todas sus versiones, 10.5281/zenodo.25585861. Lo decidió el titular ese día. El resto de la cita y de la licencia no cambia. `CITATION.cff` y `README.md` dan ese mismo DOI.

@@ -8,15 +8,15 @@ authors:
     orcid: "https://orcid.org/0009-0007-9656-6648"
 version: "2026.12.23"
 date-released: "2026-12-23"
-doi: "10.5281/zenodo.25585862"
+doi: "10.5281/zenodo.25585861"
 url: "https://github.com/DrMario-max/Baruques"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25585862"
-    description: "Repositorio depositado en Zenodo, versión 2026.12.23"
-  - type: doi
     value: "10.5281/zenodo.25585861"
     description: "Repositorio depositado en Zenodo, todas las versiones"
+  - type: doi
+    value: "10.5281/zenodo.25585862"
+    description: "Repositorio depositado en Zenodo, versión 2026.12.23"
 license:
   - CC-BY-NC-4.0
   - PolyForm-Noncommercial-1.0.0

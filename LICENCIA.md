@@ -25,7 +25,7 @@ Con eso cualquier persona, universidad o grupo de investigación puede, sin pedi
 - adaptar el material, indicando qué cambió.
 
 Condición: citar la fuente, así: «Sánchez Gómez, M. A. Baruqués, patrón de respuesta conocida.
-https://github.com/DrMario-max/Baruques. DOI 10.5281/zenodo.25248738».
+https://github.com/DrMario-max/Baruques. DOI 10.5281/zenodo.25585861».
 
 ## 2. Uso interno en empresas: permitido sin costo
 
