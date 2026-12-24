@@ -15,7 +15,7 @@ Calificación ciega: cada respuesta recibió un código al azar; dos calificador
 
 | Día | Fecha y hora de la primera llamada (Costa Rica) | Llamadas | Respondidas | Corrida |
 | --- | --- | --- | --- | --- |
-| 1 | martes 16 de diciembre, 21:05 | 180 (+23 repetidas por la desviación 1) | 126 | 49964553315 y repetición de OpenAI |
+| 1 | miércoles 16 de diciembre, 21:05 | 180 (+23 repetidas por la desviación 1) | 126 | 49964553315 y repetición de OpenAI |
 | 2 | viernes 18 de diciembre, 21:06 | 180 | 129 | 50435539599 |
 | 3 | domingo 20 de diciembre, 23:03 | 180 | 122 | 50732240685 |
 
@@ -133,3 +133,7 @@ Además, la **Adenda 1** cambió la medida principal antes de calificar, por los
 ## 9. Expediente
 
 Carpeta `resultados/fase2 calificacion/`: Acta del cierre ciego, calificaciones A y B, entrada B, veredictos adenda 1 (huella 57f0fb7c…9275), mapa de códigos (a2a5c520…0292) y clave de controles (1232c84b…308f) agregados tras la apertura, analisis adenda 1.json, analisis.json, desempate y sensibilidad.json, registro de llamadas. Respuestas crudas en `resultados/fase2 dia N/`. Historial completo en el repositorio privado DrMario-max/Baruques-ensayos.
+
+## 10. Fe de erratas
+
+23 de diciembre de 2026: en la tabla de la sección 2 decía «martes 16 de diciembre». El 16 de diciembre de 2026 fue miércoles. Se corrigió el día de la semana; no cambió ninguna fecha, hora ni cifra.

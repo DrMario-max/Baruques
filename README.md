@@ -80,9 +80,11 @@ Cada resultado vale para ese sistema, en esa configuración y ese día.
 | `Rondas terminadas/` | Paquetes completos de las rondas de los informes 1, 2 y 4: mensajes, respuestas, claves, planes, programas y registros |
 | `LICENCIA.md` y `LICENCIA PolyForm Noncommercial 1.0.0.md` | Licencia: uso no comercial permitido; uso interno gratuito en empresas; servicios o productos para terceros, por contrato |
 | `Baruques Sellado/` | Informe 5: variante opcional con cifrado (Baruqués Sellado), mapa privado y ataques. No reemplaza al v1 ni al protocolo v1.2 |
+| `Fase 2/Articulo corto de la fase 2.md` | Artículo corto con el resultado de la fase 2: «copia idéntica» declarada en falso en 61 de 355 respuestas (17,2 %) |
 | `Fase 2/` | Cierre de la fase 2 (16 al 21 de diciembre de 2026): protocolo, aprobación, huellas, desviaciones, adenda, programas, calificadores A y B, prueba de estrés, informe de cierre y paquete de datos con respuestas, calificaciones y clave de controles |
 | `Pruebas con documentos reales/` | Prueba de actas, prueba completa con Gemini, estudio puente 1 y verificador de mapeos (17 al 21 de diciembre de 2026): protocolos, programas y resultados. Los documentos y las respuestas no se publican |
 | `Nota de publicacion 22 de diciembre de 2026.md` | Qué se agregó, qué queda reservado y en qué difieren las copias públicas de los originales |
+| `Nota de publicacion 23 de diciembre de 2026.md` | Licencia versión 3, artículo corto de la fase 2 y fe de erratas del informe de cierre |
 
 Desde el 17 de diciembre de 2026, los paquetes completos de las tres rondas, con sus claves, están en `Rondas terminadas/`. Esas rondas terminaron y sus mensajes no se vuelven a usar.
 
